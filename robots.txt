@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nagyviktormechwart-create.github.io/VILL-NOVA/sitemap.xml
